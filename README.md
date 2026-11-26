@@ -58,7 +58,7 @@ The non-seasonal AR(1) model **lost to the naive baseline**: with only two Decem
 ```
 ├── README.md
 ├── report/online_retail_report.pdf
-├── notebook/online_retail.ipynb      # export from Colab (File > Download > .ipynb)
+├── notebook/online_retail.py     # export from Colab (File > Download > .ipynb)
 └── figures/                         # optional: tree, ACF/PACF, forecast plots
 ```
 
@@ -67,9 +67,5 @@ The dataset is not included; download it from the UCI link above and update the 
 ## Tools
 
 Python, pandas, NumPy, scikit-learn, statsmodels, matplotlib (Google Colab).
-
-## Author
-
-Kavya Govardanan, MSc Business Analytics, University of Sharjah.
 
 *AI assistance disclosure: Claude (Anthropic) was used to help with structured analysis code and parts of the report.*
