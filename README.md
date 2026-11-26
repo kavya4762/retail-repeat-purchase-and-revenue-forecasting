@@ -57,8 +57,8 @@ The non-seasonal AR(1) model **lost to the naive baseline**: with only two Decem
 
 ```
 ├── README.md
-├── report/CaseStudy2_Report.pdf
-├── notebook/case_study_2.ipynb      # export from Colab (File > Download > .ipynb)
+├── report/online_retail_report.pdf
+├── notebook/online_retail.ipynb      # export from Colab (File > Download > .ipynb)
 └── figures/                         # optional: tree, ACF/PACF, forecast plots
 ```
 
