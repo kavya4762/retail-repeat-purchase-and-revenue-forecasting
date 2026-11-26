@@ -18,7 +18,7 @@ from sklearn.metrics import (confusion_matrix, accuracy_score, precision_score,
 from google.colab import drive
 drive.mount('/content/drive')
 
-EXCEL_PATH = "/content/drive/MyDrive/UoS/Sem 1/Fund_BA/Case Study 2/online_retail_II.xlsx"
+EXCEL_PATH = "online_retail_II.xlsx"
 INPUT_FILES = [EXCEL_PATH]
 OUT = os.path.join(os.path.dirname(EXCEL_PATH), "outputs")
 SEED = 42
